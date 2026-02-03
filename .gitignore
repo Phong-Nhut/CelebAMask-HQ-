@@ -1,0 +1,9 @@
+# Loại bỏ thư mục dataset (đúng theo cấu trúc trong ảnh của bạn)
+data/
+
+# Loại bỏ các file rác hệ thống
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
